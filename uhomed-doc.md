@@ -43,7 +43,7 @@
 }
 ```
 
-## 2、掉电、增电回调
+## 掉电、增电回调
     2.1、触发场景，门锁电量变更，通知云控，做出相应对公寓方友好的提示
 
 ``` URL: http://api.uhomed.com/callback/lock/standard/notify/power.json ```
